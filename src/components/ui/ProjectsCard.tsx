@@ -1,0 +1,49 @@
+import { FC } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
+
+interface ProjectsCardProps {
+  title: string;
+  src?: string;
+  /** External link (GitHub) — used when there is no detail page. */
+  href?: string;
+  /** Internal detail page, e.g. /projects/my-project — takes precedence. */
+  detailSlug?: string;
+  techStack: string;
+}
+
+const ProjectsCard: FC<ProjectsCardProps> = ({
+  title,
+  src,
+  href,
+  detailSlug,
+  techStack,
+}) => {
+  const target = detailSlug ? `/projects/${detailSlug}` : href || '/';
+  const external = !detailSlug;
+  return (
+    <Link
+      href={target}
+      {...(external ? { target: '_blank' } : {})}
+      aria-label={title}
+    >
+      <div className="flex flex-col overflow-hidden gap-3 bg-white text-zinc-800 rounded-lg overflow-ellipsis">
+        {src && (
+          <Image
+            src={src}
+            alt={title}
+            width={700}
+            height={700}
+            className="aspect-video object-cover"
+          />
+        )}
+        <div className="flex flex-col px-4 py-2 h-24">
+          <div className="flex font-bold">{title}</div>
+          <div className="flex text-info text-xs">{techStack}</div>
+        </div>
+      </div>
+    </Link>
+  );
+};
+
+export default ProjectsCard;

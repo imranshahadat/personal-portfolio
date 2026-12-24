@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "title": "Imran Shahadat | Python & LLM Engineer",
+    "description": "Python and LLM Engineer building production RAG pipelines, prompt engineering, LLM API integrations and embedding-based retrieval. Lahore, Pakistan — available for immediate on-site joining."
+  },
+  "profile": {
+    "name": "Imran Shahadat",
+    "email": "imranali.13imran@gmail.com",
+    "phone": "+92 305 6151224",
+    "phoneHref": "tel:+923056151224",
+    "location": "Lahore, Pakistan",
+    "availability": "available for immediate on-site joining",
+    "linkedin": "https://www.linkedin.com/in/imranshahadat/",
+    "github": "https://github.com/imranshahadat",
+    "avatar": "/images/KRVME91801.JPG",
+    "coverImage": "/images/1649956109170.jpeg",
+    "cvFile": "/Imran-Shahadat-CV.pdf",
+    "cvLabel": "Download CV"
+  },
+  "hero": {
+    "videoId": "sW9npZVpiMI",
+    "videoTitle": "An introduction — Imran Shahadat",
+    "heading": "An introduction",
+    "badges": [
+      {
+        "icon": "HeartHandshake",
+        "label": "Backend Engineer"
+      },
+      {
+        "icon": "Timer",
+        "label": "3+ Years Experience"
+      },
+      {
+        "icon": "BrainCircuit",
+        "label": "Python & LLM Engineer"
+      },
+      {
+        "icon": "ThumbsUp",
+        "label": "8 Months in Production"
+      }
+    ],
+    "intro": "Python and LLM Engineer with 3+ years of software development experience and 8 months of production backend engineering. I build RAG pipelines, prompt engineering and LLM API integrations (OpenAI, Anthropic, Gemini) plus embedding-based retrieval on vector databases like Pinecone and Qdrant — with guardrails, hybrid search and reranking. Strong in RESTful API design, authentication and writing clean, tested, maintainable code, and comfortable using AI coding tools (Copilot, Cursor, Claude) to accelerate day-to-day development while owning the code shipped."
+  },
+  "stats": [
+    {
+      "icon": "User",
+      "strong": "Imran",
+      "text": "Shahadat"
+    },
+    {
+      "icon": "Flame",
+      "strong": "Python & LLM",
+      "text": "Engineer"
+    },
+    {
+      "icon": "Mail",
+      "strong": "imranali.13imran@gmail.com",
+      "text": ""
+    },
+    {
+      "icon": "MapPin",
+      "strong": "Lahore,",
+      "text": "Pakistan"
+    },
+    {
+      "icon": "Highlighter",
+      "strong": "Available for",
+      "text": "On-Site Joining"
+    }
+  ],
+  "experience": {
+    "title": "Experience",
+    "role": "Backend Engineer (Contract, 8 Months)",
+    "company": "seotoolrs.com",
+    "period": "Dec 2023 – Aug 2024",
+    "location": "Remote",
+    "highlights": [
+      "Built and maintained RESTful APIs and backend services in Python for a modular monolith — authentication middleware, Kafka event streams for order processing, and GraphQL API gateways serving web and mobile clients.",
+      "Co-built an anti-fraud scoring pipeline combining device fingerprinting, velocity rules, and an ML model to detect and block fraudulent payouts in production.",
+      "Designed a PostgreSQL rewards ledger with schema design, payout workers, escrow safeguards, and KYC checks to prevent duplicate transactions.",
+      "Configured Redis caching, rate limiting, and signed URL generation for media served via object storage and CDN.",
+      "Participated in code reviews, wrote unit and integration tests, and used Git-based collaborative workflows."
+    ],
+    "stack": [
+      "Python",
+      "Flask",
+      "Kafka",
+      "PostgreSQL",
+      "Redis",
+      "GraphQL",
+      "REST",
+      "Pytest"
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "Multi-Tenant Agentic RAG Platform",
+        "techStack": "Python, FastAPI, LangGraph, Pinecone, AWS S3, Redis, SQLAlchemy 2.0",
+        "imageUrl": "/projects/rag-platform.jpeg",
+        "href": "https://github.com/imranshahadat/guarded-rag-platform-",
+        "slug": "multi-tenant-agentic-rag-platform"
+      },
+      {
+        "title": "Modular Hybrid RAG & GitHub MCP Agent",
+        "techStack": "Python, FastAPI, LangGraph, Qdrant, Cohere Reranking, LangSmith, DeepEval",
+        "imageUrl": "/projects/rag-engine.jpeg",
+        "href": "https://github.com/imranshahadat/hexagonal-rag-engine",
+        "slug": "modular-hybrid-rag-github-mcp-agent"
+      }
+    ]
+  },
+  "moreProjects": {
+    "title": "More projects",
+    "items": [
+      {
+        "title": "RAG Portfolio Assistant",
+        "techStack": "Python, LangGraph, PostgreSQL, Memory",
+        "icon": "Bot",
+        "href": "https://github.com/imranshahadat/Portfolio"
+      },
+      {
+        "title": "RAG Evaluation Suite",
+        "techStack": "DeepEval, GEval, Pytest, CI quality gates",
+        "icon": "Gauge",
+        "href": "https://github.com/imranshahadat/Rag-Eval"
+      },
+      {
+        "title": "LLM Fabric",
+        "techStack": "Modular LLM service, Provider fallbacks",
+        "icon": "Boxes",
+        "href": "https://github.com/imranshahadat/llm-fabric"
+      }
+    ]
+  },
+  "techStack": {
+    "title": "What I know",
+    "categories": [
+      {
+        "title": "Languages & Frameworks",
+        "color": "#4f91f2",
+        "tech": [
+          "Python",
+          "Flask",
+          "FastAPI",
+          "REST",
+          "GraphQL",
+          "WebSockets",
+          "Node Js",
+          "Express Js"
+        ]
+      },
+      {
+        "title": "LLM & AI Engineering",
+        "color": "#f37c36",
+        "tech": [
+          "RAG Pipelines",
+          "Prompt Engineering",
+          "LangChain",
+          "LangGraph",
+          "LlamaIndex",
+          "MCP",
+          "OpenAI API",
+          "Anthropic API",
+          "Gemini API",
+          "Hybrid Search",
+          "Cohere Reranking",
+          "Guardrails",
+          "DeepEval",
+          "LangSmith"
+        ]
+      },
+      {
+        "title": "Databases & Vector Stores",
+        "color": "#e0558a",
+        "tech": [
+          "Pinecone",
+          "Qdrant",
+          "PostgreSQL",
+          "SQLAlchemy 2.0",
+          "Alembic",
+          "MongoDB",
+          "Redis",
+          "Kafka",
+          "Schema Design"
+        ]
+      },
+      {
+        "title": "Cloud, DevOps & Testing",
+        "color": "#10c0a2",
+        "tech": [
+          "AWS (S3, EC2, Lambda)",
+          "Docker",
+          "Docker Compose",
+          "GitHub Actions",
+          "Pytest",
+          "MyPy",
+          "Pyright",
+          "Ruff",
+          "Git",
+          "Linux"
+        ]
+      }
+    ]
+  },
+  "skillSections": [
+    {
+      "title": "Languages & Frameworks",
+      "items": [
+        {
+          "title": "Python",
+          "src": "/tech/llm/python.png",
+          "exp": "Daily driver since 2022",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "FastAPI",
+          "src": "/tech/llm/fastapi.png",
+          "exp": "Async REST & GraphQL APIs",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Flask",
+          "src": "/tech/llm/flask.png",
+          "exp": "Modular monolith services",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Node.js & Express",
+          "src": "/tech/backend/nodejs.webp",
+          "exp": "From MERN stack days",
+          "href": "https://github.com/imranshahadat"
+        }
+      ]
+    },
+    {
+      "title": "LLM & AI Engineering",
+      "items": [
+        {
+          "title": "RAG Pipelines",
+          "src": "/tech/llm/rag.png",
+          "exp": "Production ingestion & retrieval",
+          "href": "https://github.com/imranshahadat/guarded-rag-platform-"
+        },
+        {
+          "title": "LangChain & LangGraph",
+          "src": "/tech/llm/langchain.png",
+          "exp": "Stateful agentic workflows",
+          "href": "https://github.com/imranshahadat/hexagonal-rag-engine"
+        },
+        {
+          "title": "OpenAI API",
+          "src": "/tech/llm/openai.png",
+          "exp": "Chat, embeddings & tools",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Anthropic API",
+          "src": "/tech/llm/anthropic.png",
+          "exp": "Claude & MCP agents",
+          "href": "https://github.com/imranshahadat/hexagonal-rag-engine"
+        },
+        {
+          "title": "Gemini API",
+          "src": "/tech/llm/gemini.png",
+          "exp": "Agent tooling & vision",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Pinecone",
+          "src": "/tech/llm/pinecone.png",
+          "exp": "Namespaced multi-tenant search",
+          "href": "https://github.com/imranshahadat/guarded-rag-platform-"
+        },
+        {
+          "title": "Qdrant",
+          "src": "/tech/llm/qdrant.png",
+          "exp": "Hybrid dense + keyword search",
+          "href": "https://github.com/imranshahadat/hexagonal-rag-engine"
+        }
+      ]
+    },
+    {
+      "title": "Databases & Messaging",
+      "items": [
+        {
+          "title": "PostgreSQL",
+          "src": "/tech/llm/postgresql.png",
+          "exp": "Ledgers, audit logs & chat history",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "SQLAlchemy 2.0 + Alembic",
+          "src": "/tech/llm/sqlalchemy.png",
+          "exp": "Async ORM & migrations",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Redis",
+          "src": "/tech/llm/redis.png",
+          "exp": "Caching, queues & rate limiting",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "MongoDB",
+          "src": "/tech/database/mongo.png",
+          "exp": "Document stores",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Kafka",
+          "src": "/tech/llm/kafka.png",
+          "exp": "Order-processing event streams",
+          "href": "https://github.com/imranshahadat"
+        }
+      ]
+    },
+    {
+      "title": "APIs & Protocols",
+      "items": [
+        {
+          "title": "RESTful API Design",
+          "src": "/tech/others/rest.png",
+          "exp": "Auth middleware & versioning",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "GraphQL Gateways",
+          "src": "/tech/llm/graphql.png",
+          "exp": "Serving web & mobile clients",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "WebSockets",
+          "src": "/tech/llm/websocket.png",
+          "exp": "Real-time features",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Model Context Protocol",
+          "src": "/tech/llm/mcp.png",
+          "exp": "Tool allowlists & agent safety",
+          "href": "https://github.com/imranshahadat/hexagonal-rag-engine"
+        }
+      ]
+    },
+    {
+      "title": "Cloud, DevOps & Testing",
+      "items": [
+        {
+          "title": "Docker & Compose",
+          "src": "/tech/devops/docker.webp",
+          "exp": "Packaging every service",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "AWS (S3, EC2, Lambda)",
+          "src": "/tech/llm/aws.png",
+          "exp": "Streaming docs to object storage",
+          "href": "https://github.com/imranshahadat/guarded-rag-platform-"
+        },
+        {
+          "title": "GitHub Actions (CI/CD)",
+          "src": "/tech/llm/githubactions.png",
+          "exp": "Lint, type-check & test gates",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Pytest, MyPy, Ruff",
+          "src": "/tech/llm/pytest.png",
+          "exp": "Unit & integration suites",
+          "href": "https://github.com/imranshahadat"
+        },
+        {
+          "title": "Git & Linux",
+          "src": "/tech/devops/git.png",
+          "exp": "Git-based team workflows",
+          "href": "https://github.com/imranshahadat"
+        }
+      ]
+    }
+  ],
+  "education": {
+    "title": "Education & Certifications",
+    "degreeTitle": "Bachelor of Science in Computer Science (BSCS)",
+    "school": "University of Engineering and Technology, Lahore — Expected 2026",
+    "status": "Expected 2026",
+    "certificationsTitle": "Certifications",
+    "certifications": [
+      "MERN Stack Development — PNY Trainings, Lahore (2023)",
+      "Web Development (MEAN / PHP / SQL) — PMYSDP (NAVTTC), Lahore (2023)"
+    ]
+  },
+  "sidebar": {
+    "nav": [
+      {
+        "label": "Home",
+        "href": "/",
+        "icon": "Home"
+      },
+      {
+        "label": "About Me",
+        "href": "/#introduction",
+        "icon": "Highlighter"
+      },
+      {
+        "label": "Experience",
+        "href": "/#experience",
+        "icon": "Contact"
+      },
+      {
+        "label": "Projects — scroll down",
+        "href": "/#projects",
+        "icon": "Highlighter"
+      }
+    ],
+    "contactTitle": "Contact & Socials",
+    "contactLinks": [
+      {
+        "label": "Email",
+        "href": "mailto:imranali.13imran@gmail.com",
+        "icon": "Mail",
+        "color": "#e63946"
+      },
+      {
+        "label": "+92 305 6151224",
+        "href": "tel:+923056151224",
+        "icon": "Phone",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Linkedin",
+        "href": "https://www.linkedin.com/in/imranshahadat/",
+        "icon": "Linkedin",
+        "color": "#0277b5"
+      },
+      {
+        "label": "Github",
+        "href": "https://github.com/imranshahadat",
+        "icon": "Github",
+        "color": "#f0f0f0"
+      }
+    ],
+    "note": "Lahore, Pakistan — available for immediate on-site joining."
+  },
+  "navbar": {
+    "searchPlaceholder": "Search skills, projects... (Enter to jump)",
+    "contactButton": "Contact Me"
+  },
+  "contactForm": {
+    "recipient": "imranali.13imran@gmail.com",
+    "subject": "Portfolio contact form"
+  }
+}

@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    color-scheme: dark;
+}
+
+/* Smooth anchor scrolling for everyone, instant jumps for users who
+   turn off animations in their OS settings. */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Visible keyboard focus everywhere (hiring managers tab through forms,
+   developers tab through everything). */
+:focus-visible {
+    outline: 2px solid var(--btn-highlight);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Brief highlight when the navbar search jumps to a match. */
+@keyframes search-hit {
+    0%,
+    60% {
+        outline: 2px solid var(--btn-highlight);
+        outline-offset: 4px;
+        border-radius: 8px;
+    }
+    100% {
+        outline: 2px solid transparent;
+        outline-offset: 4px;
+    }
+}
+
+.search-hit {
+    animation: search-hit 2.2s ease-out;
+}
+
+:root {
+    /* Background */
+    --bg-primary: #14131a;
+    --card-primary: #1c1b23;
+
+    /* Button */
+    --btn-highlight: #2bd576;
+    --btn-primary: #3a3942;
+    --btn-secondary: #1c1b23;
+
+    /* Text */
+    --text-primary: #8b8a91;
+    --text-secondary: #79787f;
+    --text-info: #4f4f52;
+    --text-highlight: #fff;
+}
+
+/* @media (prefers-color-scheme: dark) {
+    :root {
+    }
+} */
+
+body {
+    color: var(--text-primary);
+    background: var(--bg-primary);
+}
+
+.toggle-button:target + #toggle {
+    display: flex;
+}
+
+.spinner {
+    color: var(--text-highlight);
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    padding: 3px;
+    overflow: visible;
+}
+.spinner > circle {
+    fill: none;
+    stroke: currentColor;
+    cx: 50%;
+    cy: 50%;
+    r: 50%;
+    stroke-width: 3px;
+    stroke-linecap: round;
+    transform-origin: center;
+}
+
+/* Scroll bar */
+::-webkit-scrollbar {
+    width: 10px; /* Width of the scrollbar */
+}
+
+/* Define the scrollbar track (background) */
+::-webkit-scrollbar-track {
+    background: transparent; /* Background color of the track */
+}
+
+/* Define the scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background: hsla(0, 0%, 0%, 0.4); /* Background color of the thumb */
+    border-radius: 6px; /* Rounded corners for the thumb */
+}
+
+/* Define the scrollbar thumb when hovered over */
+::-webkit-scrollbar-thumb:hover {
+    background: hsla(
+        0,
+        0%,
+        0%,
+        0.5
+    ); /* Background color of the thumb when hovered */
+}

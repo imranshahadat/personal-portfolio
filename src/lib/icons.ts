@@ -1,0 +1,67 @@
+import {
+    Award,
+    Bot,
+    Boxes,
+    BrainCircuit,
+    Briefcase,
+    Building2,
+    CalendarDays,
+    ChevronRight,
+    Circle,
+    Contact,
+    Flame,
+    Gauge,
+    Github,
+    GraduationCap,
+    HeartHandshake,
+    Highlighter,
+    Home,
+    Linkedin,
+    LucideIcon,
+    Mail,
+    MapPin,
+    Phone,
+    Share2,
+    Shirt,
+    Gamepad2,
+    ThumbsUp,
+    Timer,
+    User,
+} from 'lucide-react';
+
+// Every icon referenced by src/data/portfolio.json, keyed lower-case so the
+// JSON can use any casing ("Bot", "bot", "BOT").
+const iconsMap: Record<string, LucideIcon> = {
+    award: Award,
+    bot: Bot,
+    boxes: Boxes,
+    braincircuit: BrainCircuit,
+    briefcase: Briefcase,
+    building2: Building2,
+    calendardays: CalendarDays,
+    chevronright: ChevronRight,
+    circle: Circle,
+    contact: Contact,
+    flame: Flame,
+    gamepad2: Gamepad2,
+    gauge: Gauge,
+    github: Github,
+    graduationcap: GraduationCap,
+    hearthandshake: HeartHandshake,
+    highlighter: Highlighter,
+    home: Home,
+    linkedin: Linkedin,
+    mail: Mail,
+    mappin: MapPin,
+    phone: Phone,
+    share2: Share2,
+    shirt: Shirt,
+    thumbsup: ThumbsUp,
+    timer: Timer,
+    user: User,
+};
+
+export function getIcon(name?: string): LucideIcon {
+    if (!name) return Circle;
+    return iconsMap[name.toLowerCase()] || Circle;
+}
